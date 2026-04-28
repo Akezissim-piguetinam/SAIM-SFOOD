@@ -1,0 +1,365 @@
+* {
+    text-decoration: none;
+}
+
+header {
+    width: 100%;
+    height: 2.5rem;
+    background-color: #C8E6C9;
+    margin: 0;
+    top: 0;
+    left: 0;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    font-family: sans-serif; 
+    align-items: center;
+    box-shadow: 0 0 4px 0;
+    border-radius: 15px;
+}
+
+nav > a {
+    display: inline;
+    margin: 10px;
+    font-size: 24px;
+    color: black;
+    font-weight: medium;
+}
+
+.logo {
+    font-size: 36px;
+    font-weight: bolder;
+    color: gray;
+}
+
+.logo span {
+    color: #FFC108;
+}
+
+section {
+    width: 100%;
+    display: flex;
+    padding-top: 10px; 
+}
+
+.hero {
+    padding-top: 3rem;
+    display: flex;
+    height: 65%;
+    background-color: #C8E6C9;
+    justify-content: space-between;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text p {
+    font-size: 64px;
+    text-align: center;
+}
+
+.hero .logo {
+    margin-top: 90px;
+    font-size: 72px;
+}
+
+.btn {
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+}
+
+.btn button {
+    justify-content: center;
+    text-align: center;
+    font-size: 18px;
+}
+
+button a {
+    color: black;
+}
+
+button:hover {
+    background-color: #FFC108;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.Cta1 {
+    background-color: blue;
+}
+
+.Cta1:hover {
+    background: skyblue;
+    box-shadow: 0 0 15px #2d5a27, 0 0 60px #2d5a27, 0 0 120px #2d5a27;
+}
+
+.Cta2 {
+    background-color: #A1C0A1;
+}
+
+.Cta2:hover {
+    background-color: green;
+} 
+
+
+h5 {
+    font-size: 18px;
+    text-align: center;
+    margin-top: 250px;
+}
+
+.hero img {
+    left: auto;
+}
+
+#Aproposdenous {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.text {
+    left: auto;
+    display: block;
+    width: 60%;
+    font-size: 20px;
+    background-color: #FFC108;
+    margin: 2px;
+    border-radius: 25px;
+    font-family: ink free;
+    box-shadow: gray 0 0 4px 0;
+}
+
+.text p {
+    padding: 5px;
+}
+
+#img1 {
+    width: 39%;
+    height: 300px;
+    border-radius: 15px;
+}
+
+#Nosplats {
+    display: block;
+}
+
+.en-tete {
+    width: 100%;
+    height: 3%;
+    border: 1px;
+    background-color: #C8E6C9;
+    text-align: center;
+    font-family: ink free;
+    font-weight: bold;
+    font-size: 24px;
+    box-shadow: 0 0 4px 0;
+}
+
+.catalogue {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.catalogue > div {
+    display: block;
+}
+
+.catalogue > div p {
+    background-color: #FFC108;
+    margin: 25px 15px 0px;
+    border-radius: 25px;
+    font-family: Ink free;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.catalogue img {
+    border-radius: 25px;
+    height: 265px;
+    width: 265px;
+}
+
+#Nosqualites > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#Nosqualites {
+    display: inline;
+}
+
+#Nosqualites .text {
+    background-color: #C8E6C9;
+    width: 65%;
+}
+
+#Nosqualites img {
+    width: 34%;
+    height: 250px;
+    border-radius: 10px;
+}
+
+#Nouscontacter .text {
+    background-color: #C8E6C9; 
+    margin-top: 15px;
+    margin: 15px 265px;
+    justify-content: center;
+}
+
+.Cta {
+    font-weight: bold;
+    text-align: center;
+}
+
+button {
+    border-radius: 50px;
+    color: black;
+    background-color: green; 
+    font-size: 20px;
+    padding: 10px;
+    margin: 25px 50px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    position: relative;
+    overflow: hidden;
+}
+
+footer {
+    background-color: #E1F2EE;
+    width: 100%;
+}
+
+footer > p {
+    font-size: 16px;
+    font-weight: lighter;
+    text-align: center;
+    margin-top: 5px;
+}
+
+footer > div {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer .logo {
+    font-size: 16px;
+    color: black;
+}
+
+.signature {
+    left: auto;
+    font-size: 16px;
+    text-align: center;
+}
+
+i {
+    margin-top: 35px;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        height: 50px;
+    }
+
+    nav > a {
+        display: none;
+}
+
+    .hero {
+        height: auto;
+    }
+
+    .hero .logo {
+        margin-top: 45px;
+        font-size: 36px;
+    }
+
+    .btn {
+        display: flex;
+    }
+
+    .btn button {
+        font-size: 16px;
+    }
+
+    .Cta1 {
+        border-radius: 15px;
+    }
+
+    .Cta2 {
+        border-radius: 15px;
+    }
+
+    .hero-text p {
+        font-size: 32px;
+    }
+
+    .hero img {
+        height: auto;
+        width: 45%;
+        left: 0;
+    }
+
+    h5 {
+        margin-top: 90px;
+    }
+
+    .text {
+        font-size: 18px;
+    }
+
+    .catalogue {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        margin: auto;
+        padding: 0 10px;
+    }
+
+    .catalogue > div p {
+        border-radius: 10px;
+        font-style: 18px;
+    }
+
+    .catalogue img {
+        width: 95px;
+        height: 95px;
+    }
+
+    #Nosqualites .text {
+        width: 64%;
+    }
+
+    #Nouscontacter {
+        width: 90%;
+        height: auto;
+        justify-content: center;
+    }
+
+    #Nouscontacter .text {
+        margin: 15px 5%;
+    }
+
+    button {
+        margin: 5px 15px;
+        font-size: 18px;
+        padding: 5px;
+    }
+
+    footer > p {
+        font-size: 14px;
+    }
+
+    .signature {
+        font-size: 12px;
+    }
+}
