@@ -201,6 +201,88 @@ h5 {
     width: 65%;
 }
 
+.Avis {
+    width: 100%;
+    display: block;
+    font-family: 'Nunito', sans-serif;
+    justify-content: center;
+}
+.avis {
+    display: grid, flex;
+    margin: 1rem;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    background: #f5f0e0;
+}
+
+.avis-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 14px 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,08);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.avis-card:hover {
+    transform: translate(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,12);
+}
+
+.auteur {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: #fff;
+    flex-shrink: 0;
+}
+
+.avatar .orange {
+    background: #f4a825;
+}
+
+.avatar .green {
+    background: #5aab3f;
+}
+
+.info-auteur {
+    display: flex;
+    flex-direction: column;
+}
+
+.nom {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: #2d2d2d;
+}
+
+.stars {
+    color: #f4a825;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+}
+
+.avis .text {
+    font-size: 0.78rem;
+    color: #555;
+    line-height: 1.55;
+    font-weight: 600;
+    background-color: #C8E6C9;
+}
+
 #Nosqualites img {
     width: 34%;
     height: 250px;
